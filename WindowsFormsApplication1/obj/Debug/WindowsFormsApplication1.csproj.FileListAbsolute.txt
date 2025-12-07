@@ -1,0 +1,28 @@
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csprojResolveAssemblyReference.cache
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.GenerateResource.Cache
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form2.resources
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form3.resources
+Z:\ИСПб-034\Моделирование и анализ ПО\Канатова\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form4.resources
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.AssemblyReference.cache
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe.config
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form2.resources
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form3.resources
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form4.resources
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.GenerateResource.cache
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.CoreCompileInputs.cache
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\bin\Debug\vv.accdb
+C:\Users\varva\Desktop\2\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form5.resources
